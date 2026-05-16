@@ -4,7 +4,7 @@ A defensive, production-oriented webhook bot that receives TradingView alerts an
 
 Designed for traders who want their Pine Script signals to fire real orders without the bot silently breaking at 3am.
 
-> Built and maintained by [@SPWEPS](https://github.com/spweps). Available for consulting on extending this to additional exchanges (Binance, Kraken, Coinbase, MEXC, OKX) — typically 2–4 hours per venue. DM on GitHub.
+> Built and maintained by [@SPARRYW](https://github.com/sparryw). Available for consulting on extending this to additional exchanges (Binance, Kraken, Coinbase, MEXC, OKX) — typically 2–4 hours per venue. DM on GitHub.
 
 ---
 
