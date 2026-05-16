@@ -1,0 +1,6 @@
+flask>=3.0
+pyyaml>=6.0
+ccxt>=4.4
+hyperliquid-python-sdk>=0.10
+eth-account>=0.11
+pytest>=8.0

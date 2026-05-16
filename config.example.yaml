@@ -1,0 +1,45 @@
+# config.example.yaml
+# Copy to config.yaml and fill in your values. config.yaml is gitignored.
+
+# DRY-RUN MODE: runs without any API keys. All orders are simulated.
+# Set to false only when you have keys configured and want to trade for real.
+dry_run: true
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+
+webhook:
+  # The shared secret your TradingView alerts will send.
+  # Generate something long and random — this is how the bot trusts an inbound webhook.
+  secret: "change_me_to_a_long_random_string"
+
+# Default order size if the webhook doesn't specify one.
+default_size: 0.01
+
+throttle:
+  # Minimum price move (as a fraction) before a new order placement is allowed
+  # on the same symbol. 0.001 = 0.1%.
+  min_price_delta: 0.001
+  # Minimum time in milliseconds between placements on the same symbol.
+  min_delay_ms: 500
+
+exchanges:
+  bybit:
+    enabled: true
+    testnet: true
+    api_key: ""
+    api_secret: ""
+
+  bitget:
+    enabled: false
+    testnet: true
+    api_key: ""
+    api_secret: ""
+    passphrase: ""
+
+  hyperliquid:
+    enabled: false
+    testnet: true
+    wallet_address: ""
+    secret_key: ""
